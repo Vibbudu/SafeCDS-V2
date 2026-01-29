@@ -78,6 +78,10 @@ class ClinicalVerifier:
             return "Hypertension"
         return value.strip()
 
+    def supported_axioms(self) -> List[str]:
+        """Return the list of formal contraindication axioms enforced by the verifier."""
+        return sorted(self.axiom_feedback_map.keys())
+
     def verify(
         self,
         patient_id: str,
