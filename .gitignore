@@ -86,3 +86,7 @@ ehthumbs_vista.db
 # Logs
 *.log
 logs/
+
+# Local test and coverage outputs
+.pytest_cache/
+.coverage
