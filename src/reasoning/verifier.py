@@ -61,6 +61,8 @@ class ClinicalVerifier:
 
     def _normalize_name(self, value: str) -> str:
         """Standardize condition/drug strings to match ontology identifiers."""
+        if not value:
+            return ""
         val = value.strip().replace(" ", "_").replace("-", "_").lower()
         if "metformin" in val:
             return "Metformin"
