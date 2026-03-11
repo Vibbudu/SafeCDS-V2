@@ -16,7 +16,7 @@ logger = logging.getLogger("safecds.agents")
 
 
 class ClinicalHypothesis(BaseModel):
-    """Pydantic schema contract for generative model output (diagnosis + treatment)."""
+    """Validated Pydantic schema contract for clinical diagnosis and proposed therapy."""
     diagnosis: List[str] = Field(
         ...,
         description="Exact medical condition(s) diagnosed from the input clinical evidence and lab panels",
