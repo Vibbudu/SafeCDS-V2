@@ -21,7 +21,7 @@ from src.retrieval.hybrid_retriever import HybridClinicalRetriever
 
 logger = logging.getLogger("safecds.api")
 
-# Directory paths
+# Core data and ontology paths resolved relative to repository root
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 COHORT_PATH = BASE_DIR / "data" / "cohort.json"
