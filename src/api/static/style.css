@@ -27,6 +27,9 @@
   --danger-red: #dc2626;
   --danger-red-bg: #fef2f2;
   --danger-red-border: rgba(220, 38, 38, 0.2);
+
+  /* Subtle focus ring */
+  --focus-ring: rgba(23, 23, 23, 0.16);
   
   --warning-amber: #d97706;
   --warning-amber-bg: #fffbeb;
