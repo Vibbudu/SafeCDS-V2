@@ -72,7 +72,7 @@ class ClinicalVerifier:
             return "Insulin"
         if "amlodipine" in val:
             return "Amlodipine"
-        if "ckd" in val or "kidney" in val or "renal" in val:
+        if "ckd" in val or "kidney" in val or "renal" in val or "egfr" in val:
             return "CKD_Stage_4_5"
         if "t2dm" in val or "diabetes" in val:
             return "T2DM"
