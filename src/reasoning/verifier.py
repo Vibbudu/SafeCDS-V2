@@ -16,7 +16,7 @@ logger = logging.getLogger("safecds.reasoning")
 
 @dataclass
 class VerificationResult:
-    """Outcome of formal clinical verification."""
+    """Outcome of formal OWL 2 DL clinical verification."""
     is_safe: bool
     status: str  # "PASS" or "FAIL"
     violated_axioms: List[str] = field(default_factory=list)
