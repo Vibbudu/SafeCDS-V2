@@ -68,7 +68,7 @@ class ClinicalVerifier:
             return "Metformin"
         if "lisinopril" in val:
             return "Lisinopril"
-        if "insulin" in val or "humalog" in val:
+        if "insulin" in val or "humalog" in val or "lantus" in val:
             return "Insulin"
         if "amlodipine" in val or "norvasc" in val:
             return "Amlodipine"
