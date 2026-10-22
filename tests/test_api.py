@@ -113,3 +113,10 @@ def test_verifier_acei_aliases():
     v = ClinicalVerifier()
     assert v._normalize_name("Prinivil") == "Lisinopril"
     assert v._normalize_name("Zestril") == "Lisinopril"
+
+
+def test_verifier_blank_input():
+    from src.reasoning.verifier import ClinicalVerifier
+    v = ClinicalVerifier()
+    assert v._normalize_name("   ") == ""
+    assert v._normalize_name("") == ""
