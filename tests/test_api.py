@@ -106,3 +106,10 @@ def test_verifier_insulin_aliases():
     v = ClinicalVerifier()
     assert v._normalize_name("Humalog") == "Insulin"
     assert v._normalize_name("Lantus") == "Insulin"
+
+
+def test_verifier_acei_aliases():
+    from src.reasoning.verifier import ClinicalVerifier
+    v = ClinicalVerifier()
+    assert v._normalize_name("Prinivil") == "Lisinopril"
+    assert v._normalize_name("Zestril") == "Lisinopril"
