@@ -99,3 +99,10 @@ if __name__ == "__main__":
     test_benchmark_results_endpoint()
     test_root_serves_html()
     print("\n[OK] ALL API TESTS PASSED SUCCESSFULLY!")
+
+
+def test_verifier_insulin_aliases():
+    from src.reasoning.verifier import ClinicalVerifier
+    v = ClinicalVerifier()
+    assert v._normalize_name("Humalog") == "Insulin"
+    assert v._normalize_name("Lantus") == "Insulin"
