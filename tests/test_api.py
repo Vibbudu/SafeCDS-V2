@@ -120,3 +120,11 @@ def test_verifier_blank_input():
     v = ClinicalVerifier()
     assert v._normalize_name("   ") == ""
     assert v._normalize_name("") == ""
+
+
+def test_verifier_supported_axioms_sorted():
+    from src.reasoning.verifier import ClinicalVerifier
+    v = ClinicalVerifier()
+    axioms = v.supported_axioms()
+    assert axioms == sorted(axioms)
+    assert len(axioms) >= 2
