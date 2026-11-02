@@ -1356,3 +1356,7 @@ html, body {
     grid-template-columns: 1fr;
   }
 }
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
