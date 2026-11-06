@@ -1383,3 +1383,9 @@ html {
     transition-duration: 0.01ms !important;
   }
 }
+
+.mono-badge {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: -0.01em;
+}
