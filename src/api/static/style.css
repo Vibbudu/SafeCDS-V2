@@ -1389,3 +1389,8 @@ html {
   font-size: 0.82rem;
   letter-spacing: -0.01em;
 }
+
+::selection {
+  background: var(--accent-indigo-bg);
+  color: var(--text-primary);
+}
