@@ -1394,3 +1394,10 @@ html {
   background: var(--accent-indigo-bg);
   color: var(--text-primary);
 }
+
+@media print {
+  .bottom-capsule,
+  .film-grain-overlay {
+    display: none !important;
+  }
+}
