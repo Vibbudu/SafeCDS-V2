@@ -1401,3 +1401,8 @@ html {
     display: none !important;
   }
 }
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
