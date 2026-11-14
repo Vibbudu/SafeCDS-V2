@@ -1406,3 +1406,9 @@ button:disabled {
   opacity: 0.55;
   cursor: not-allowed;
 }
+
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
