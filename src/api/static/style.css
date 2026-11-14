@@ -1412,3 +1412,7 @@ button:disabled {
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
+.card-interactive {
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
