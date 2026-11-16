@@ -114,6 +114,9 @@ class HybridClinicalRetriever:
 
         RRF(d) = sum(1 / (k + rank(d)))
         """
+        if top_k <= 0:
+            return []
+
         sparse_ranks = self._sparse_search(query)
         dense_ranks = self._dense_search(query)
 
