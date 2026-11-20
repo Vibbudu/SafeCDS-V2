@@ -11,7 +11,7 @@ logger = logging.getLogger("safecds.retrieval")
 class HybridClinicalRetriever:
     """Combines dense semantic embeddings (FAISS + MiniLM) with sparse lexical search (BM25)
 
-    fused via Reciprocal Rank Fusion (k=60).
+    fused via Reciprocal Rank Fusion (default k=60).
     """
 
     def __init__(self, guidelines_path: str = "data/guidelines.json", rrf_k: int = 60):
