@@ -82,6 +82,8 @@ class HybridClinicalRetriever:
     def _sparse_search(self, query: str) -> List[int]:
         """Return document indices sorted by sparse score."""
         tokens = query.lower().split()
+        if not tokens:
+            return list(range(len(self.documents)))
         if self.bm25:
             scores = self.bm25.get_scores(tokens)
             ranked_indices = list(range(len(self.documents)))
