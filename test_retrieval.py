@@ -28,3 +28,8 @@ def test_retriever():
 
 if __name__ == "__main__":
     test_retriever()
+
+
+def test_retriever_zero_top_k():
+    retriever = HybridClinicalRetriever(guidelines_path="data/guidelines.json", rrf_k=60)
+    assert retriever.retrieve("CKD", top_k=0) == []
