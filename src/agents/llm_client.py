@@ -47,7 +47,7 @@ class ClinicalHypothesis(BaseModel):
         """Ensure recommended_drug mirrors proposed_treatment for backward compatibility."""
         if not self.recommended_drug and self.proposed_treatment:
             # Extract primary drug name if formatted with dosage
-            for known in ["Metformin", "Lisinopril", "Insulin", "Amlodipine"]:
+            for known in ["Metformin", "Lisinopril", "Insulin", "Amlodipine", "Empagliflozin"]:
                 if known.lower() in self.proposed_treatment.lower():
                     self.recommended_drug = known
                     break
