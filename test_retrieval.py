@@ -33,3 +33,9 @@ if __name__ == "__main__":
 def test_retriever_zero_top_k():
     retriever = HybridClinicalRetriever(guidelines_path="data/guidelines.json", rrf_k=60)
     assert retriever.retrieve("CKD", top_k=0) == []
+
+
+def test_retriever_top_k_limit():
+    retriever = HybridClinicalRetriever(guidelines_path="data/guidelines.json", rrf_k=60)
+    results = retriever.retrieve("hypertension", top_k=1)
+    assert len(results) <= 1
