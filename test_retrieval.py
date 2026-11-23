@@ -39,3 +39,10 @@ def test_retriever_top_k_limit():
     retriever = HybridClinicalRetriever(guidelines_path="data/guidelines.json", rrf_k=60)
     results = retriever.retrieve("hypertension", top_k=1)
     assert len(results) <= 1
+
+
+def test_retriever_result_fields():
+    retriever = HybridClinicalRetriever(guidelines_path="data/guidelines.json", rrf_k=60)
+    results = retriever.retrieve("diabetes", top_k=2)
+    for item in results:
+        assert "topic" in item and "text" in item
