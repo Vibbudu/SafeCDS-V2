@@ -128,3 +128,13 @@ def test_verifier_supported_axioms_sorted():
     axioms = v.supported_axioms()
     assert axioms == sorted(axioms)
     assert len(axioms) >= 2
+
+
+def test_clinical_hypothesis_sync_drug():
+    from src.agents.llm_client import ClinicalHypothesis
+    h = ClinicalHypothesis(
+        diagnosis=["CKD_Stage_4_5"],
+        clinical_rationale="Avoid renally cleared agents.",
+        proposed_treatment="Amlodipine 5mg daily",
+    )
+    assert h.recommended_drug == "Amlodipine"
