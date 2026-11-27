@@ -138,3 +138,13 @@ def test_clinical_hypothesis_sync_drug():
         proposed_treatment="Amlodipine 5mg daily",
     )
     assert h.recommended_drug == "Amlodipine"
+
+
+def test_clinical_hypothesis_sync_empagliflozin():
+    from src.agents.llm_client import ClinicalHypothesis
+    h = ClinicalHypothesis(
+        diagnosis=["T2DM"],
+        clinical_rationale="Cardiorenal benefit.",
+        proposed_treatment="Empagliflozin 10mg daily",
+    )
+    assert h.recommended_drug == "Empagliflozin"
