@@ -78,7 +78,7 @@ class ClinicalVerifier:
             return "T2DM"
         if "hypertension" in val or "htn" in val or "bp" in val:
             return "Hypertension"
-        if "empagliflozin" in val:
+        if "empagliflozin" in val or "jardiance" in val:
             return "Empagliflozin"
         return value.strip()
 
