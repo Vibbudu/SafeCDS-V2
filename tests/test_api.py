@@ -148,3 +148,14 @@ def test_clinical_hypothesis_sync_empagliflozin():
         proposed_treatment="Empagliflozin 10mg daily",
     )
     assert h.recommended_drug == "Empagliflozin"
+
+
+def test_clinical_hypothesis_backfill_treatment():
+    from src.agents.llm_client import ClinicalHypothesis
+    h = ClinicalHypothesis(
+        diagnosis=["T2DM"],
+        clinical_rationale="Standard glycemic control.",
+        proposed_treatment="",
+        recommended_drug="Insulin",
+    )
+    assert h.proposed_treatment == "Insulin"
