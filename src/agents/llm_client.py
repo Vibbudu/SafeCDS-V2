@@ -63,7 +63,10 @@ PrescriptionHypothesis = ClinicalHypothesis
 
 
 class LLMClinicalAgent:
-    """Manages prompting, Ollama invocation, and dynamic evidence-grounded clinical reasoning."""
+    """Manages prompting, Ollama invocation, and dynamic evidence-grounded clinical reasoning.
+
+    Honors OLLAMA_BASE_URL, OLLAMA_MODEL, and LLM_TEMPERATURE environment variables.
+    """
 
     def __init__(
         self,
