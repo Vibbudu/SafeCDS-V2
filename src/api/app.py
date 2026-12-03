@@ -56,7 +56,7 @@ class PatientEvaluationRequest(BaseModel):
     conditions: List[str] = Field(default_factory=lambda: ["CKD_Stage_4_5", "Hypertension"])
     clinical_notes: str = Field(default="", description="Clinical notes, history, or presentation narrative")
     vitals: Optional[Dict[str, Any]] = Field(default_factory=dict, description="eGFR, BP, HbA1c, etc.")
-    max_retries: int = Field(default=3, ge=1, le=5)
+    max_retries: int = Field(default=3, ge=1, le=5, description="Max self-correction attempts (1-5)")
 
 
 # --- API Endpoints ---
