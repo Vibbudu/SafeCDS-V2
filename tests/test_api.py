@@ -159,3 +159,9 @@ def test_clinical_hypothesis_backfill_treatment():
         recommended_drug="Insulin",
     )
     assert h.proposed_treatment == "Insulin"
+
+
+def test_status_ontology_name():
+    res = client.get("/api/status")
+    assert res.status_code == 200
+    assert res.json()["reasoner"]["ontology_file"].endswith(".owl")
