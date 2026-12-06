@@ -165,3 +165,9 @@ def test_status_ontology_name():
     res = client.get("/api/status")
     assert res.status_code == 200
     assert res.json()["reasoner"]["ontology_file"].endswith(".owl")
+
+
+def test_status_isolation_mode():
+    res = client.get("/api/status")
+    assert res.status_code == 200
+    assert res.json()["reasoner"]["isolation_mode"] == "EPHEMERAL_WORLD_PER_TRIAL"
