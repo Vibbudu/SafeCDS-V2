@@ -171,3 +171,10 @@ def test_status_isolation_mode():
     res = client.get("/api/status")
     assert res.status_code == 200
     assert res.json()["reasoner"]["isolation_mode"] == "EPHEMERAL_WORLD_PER_TRIAL"
+
+
+def test_guidelines_schema_fields():
+    res = client.get("/api/guidelines")
+    assert res.status_code == 200
+    for item in res.json():
+        assert "topic" in item and "text" in item
