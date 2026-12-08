@@ -64,7 +64,7 @@ class ClinicalVerifier:
         if not value:
             return ""
         val = value.strip().replace(" ", "_").replace("-", "_").lower()
-        if "metformin" in val:
+        if "metformin" in val or "glucophage" in val:
             return "Metformin"
         if "lisinopril" in val:
             return "Lisinopril"
