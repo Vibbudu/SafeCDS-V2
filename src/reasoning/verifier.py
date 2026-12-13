@@ -70,7 +70,7 @@ class ClinicalVerifier:
             return "Lisinopril"
         if "insulin" in val:
             return "Insulin"
-        if "amlodipine" in val:
+        if "amlodipine" in val or "norvasc" in val:
             return "Amlodipine"
         if "ckd" in val or "kidney" in val or "renal" in val or "egfr" in val:
             return "CKD_Stage_4_5"
