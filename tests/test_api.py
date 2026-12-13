@@ -178,3 +178,10 @@ def test_guidelines_schema_fields():
     assert res.status_code == 200
     for item in res.json():
         assert "topic" in item and "text" in item
+
+
+def test_patients_have_ids():
+    res = client.get("/api/patients")
+    assert res.status_code == 200
+    for p in res.json():
+        assert p.get("patient_id")
