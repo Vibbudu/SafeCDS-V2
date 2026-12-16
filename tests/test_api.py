@@ -185,3 +185,8 @@ def test_patients_have_ids():
     assert res.status_code == 200
     for p in res.json():
         assert p.get("patient_id")
+
+
+def test_evaluation_rejects_invalid_retries():
+    res = client.post("/api/evaluate", json={"patient_id": "PT_002", "max_retries": 99})
+    assert res.status_code == 422
