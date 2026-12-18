@@ -195,3 +195,10 @@ def test_evaluation_rejects_invalid_retries():
 def test_evaluation_rejects_zero_retries():
     res = client.post("/api/evaluate", json={"patient_id": "PT_002", "max_retries": 0})
     assert res.status_code == 422
+
+
+def test_ontology_axioms_have_formulas():
+    res = client.get("/api/ontology")
+    assert res.status_code == 200
+    for ax in res.json()["axioms"]:
+        assert ax.get("name")
