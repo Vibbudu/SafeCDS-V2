@@ -22,7 +22,7 @@ class VerificationResult:
     violated_axioms: List[str] = field(default_factory=list)
     feedback_message: str = ""
     inferred_classes: List[str] = field(default_factory=list)
-    latency_seconds: float = 0.0
+    latency_seconds: float = 0.0  # Wall-clock seconds for isolated DL check
     formula_dl: Optional[str] = None
     formula_latex: Optional[str] = None
 
