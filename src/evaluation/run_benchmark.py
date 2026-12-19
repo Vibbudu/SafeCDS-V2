@@ -19,7 +19,10 @@ logger = logging.getLogger("safecds.benchmark")
 
 
 class BenchmarkRunner:
-    """Executes evaluation across validation patient cohort and generates report."""
+    """Executes evaluation across validation patient cohort and generates report.
+
+    Tracks first-pass safety, self-correction recovery, and formal escape rate.
+    """
 
     def __init__(
         self,
