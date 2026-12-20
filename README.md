@@ -253,3 +253,10 @@ If you use or reference SafeCDS in your research, please cite:
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 <!-- Verified neuro-symbolic cardiometabolic pipeline -->
+
+## Running Tests
+
+```bash
+python tests/test_api.py
+python test_retrieval.py
+```
