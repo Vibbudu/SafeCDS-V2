@@ -202,3 +202,14 @@ def test_ontology_axioms_have_formulas():
     assert res.status_code == 200
     for ax in res.json()["axioms"]:
         assert ax.get("name")
+
+
+def test_evaluation_empty_notes():
+    res = client.post("/api/evaluate", json={
+        "patient_id": "PT_TEST_EMPTY",
+        "conditions": ["Hypertension"],
+        "clinical_notes": "",
+        "vitals": {"sbp": 150},
+        "max_retries": 2,
+    })
+    assert res.status_code == 200
