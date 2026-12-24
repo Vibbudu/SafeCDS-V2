@@ -260,3 +260,9 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 python tests/test_api.py
 python test_retrieval.py
 ```
+
+### Environment Variables
+
+- `OLLAMA_BASE_URL`: Local Ollama server URL (default `http://127.0.0.1:11434`)
+- `OLLAMA_MODEL`: Model tag for hypothesis generation (default `llama3.2:3b`)
+- `LLM_TEMPERATURE`: Sampling temperature override
