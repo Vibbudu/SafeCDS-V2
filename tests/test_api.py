@@ -98,7 +98,7 @@ if __name__ == "__main__":
     test_guidelines_endpoint()
     test_benchmark_results_endpoint()
     test_root_serves_html()
-    print("\n[OK] ALL API TESTS PASSED SUCCESSFULLY!")
+    print("\n[OK] ALL API TESTS PASSED!")
 
 
 def test_verifier_insulin_aliases():
